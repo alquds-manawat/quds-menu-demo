@@ -927,7 +927,8 @@ if('serviceWorker' in navigator){addEventListener('load',function(){navigator.se
     d.setAttribute('data-price', String(it.price));
     d.setAttribute('data-available','1');
     var img=it.img||'';
-    if(img && img.indexOf('http')!==0) img='https://alquds-manawat.github.io/quds-menu/'+img;
+    if(!img) img='https://alquds-manawat.github.io/quds-menu/27-icon-512.png';
+    if(img.indexOf('http')!==0) img='https://alquds-manawat.github.io/quds-menu/'+img;
     d.innerHTML='<img class="menu-photo" src="'+img+'" alt="'+it.name+'">'+
       '<div class="menu-info"><div class="menu-name">'+it.name+'</div>'+
       '<span class="menu-avail">متوفر</span><div class="menu-price-row">'+
