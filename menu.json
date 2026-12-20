@@ -1,7 +1,7 @@
 {
  "v": 1,
- "updatedAt": "2026-12-20T21:45:23+02:00",
- "appliedAtMs": 1797795916963,
+ "updatedAt": "2026-12-20T22:15:10+02:00",
+ "appliedAtMs": 1797797703159,
  "sections": [
   "السماعات"
  ],
@@ -9,7 +9,7 @@
   {
    "name": "سماعة YLSAN HF-01",
    "price": 25,
-   "old": 40,
+   "old": 45,
    "brand": "YLSAN",
    "section": "السماعات",
    "order": 0,
