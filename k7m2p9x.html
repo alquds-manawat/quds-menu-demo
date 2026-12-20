@@ -39,7 +39,9 @@
   .row1{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:1;min-width:0}
   .nm{font-size:14.5px;font-weight:800;line-height:1.35;flex:1;min-width:0}
   .pricebox{display:flex;align-items:center;gap:6px;margin-top:9px}
-  .pricebox input{height:42px;width:104px;text-align:center;font-size:16px;font-weight:800}
+  .pricebox input{height:42px;width:96px;text-align:center;font-size:16px;font-weight:800}
+  .pricebox input.old{width:96px;font-size:14px;font-weight:700;color:var(--muted)}
+  .pricebox input.old::placeholder{font-size:11.5px;font-weight:600;color:var(--muted2)}
   .cur{color:var(--muted);font-size:13px;font-weight:700}
   .save{height:42px;border:0;border-radius:11px;background:var(--gold);color:#20180a;font-weight:800;font-size:14px;padding:0 16px;margin-inline-start:auto}
   .save[disabled]{background:var(--card2);color:var(--muted2);border:1px solid var(--line2)}
@@ -166,6 +168,7 @@
       var it=idx[o.name];
       if(!it){ it={name:o.name,price:o.amount,old:0,brand:(o.meta&&o.meta.b)||"",section:(o.meta&&o.meta.s)||"السماعات",order:(o.meta&&o.meta.o)||999,img:"",hidden:0}; items.push(it); idx[o.name]=it; }
       it.price=o.amount;
+      if(o.meta && typeof o.meta.op!=="undefined") it.old=Number(o.meta.op)||0;
       if(o.meta && typeof o.meta.h!=="undefined") it.hidden=Number(o.meta.h)||0;
       if(o.meta && o.meta.s) it.section=o.meta.s;
       it.pending=true;
@@ -187,37 +190,42 @@
         + '<div class="row1"><div class="nm">'+esc(x.name)+(x.pending?' <span class="muted">•</span>':'')+'</div>'
         + '<label class="sw"><input type="checkbox" class="hid"'+(x.hidden?' checked':'')+'> مخفي</label></div></div>'
         + '<div class="pricebox"><input class="pr" type="number" inputmode="numeric" value="'+x.price+'"><span class="cur">ج.م</span>'
+        + '<input class="old" type="number" inputmode="numeric" placeholder="قبل الخصم" value="'+(x.old?x.old:'')+'">'
         + '<button class="save" disabled>حفظ</button></div>'
         + '</div>';
     });
     $("list").innerHTML=html;
     [].forEach.call($("list").querySelectorAll(".item"), function(row){
       var name=row.getAttribute("data-name");
-      var pr=row.querySelector(".pr"), hid=row.querySelector(".hid"), btn=row.querySelector(".save");
-      var base=merged().filter(function(x){ return x.name===name; })[0]||{price:0,hidden:0};
+      var pr=row.querySelector(".pr"), oldEl=row.querySelector(".old"), hid=row.querySelector(".hid"), btn=row.querySelector(".save");
+      var base=merged().filter(function(x){ return x.name===name; })[0]||{price:0,old:0,hidden:0};
       function chk(){
-        var changed=(Number(pr.value)!==Number(base.price)) || ((hid.checked?1:0)!==Number(base.hidden));
+        var changed=(Number(pr.value)!==Number(base.price))
+          || (Number(oldEl.value||0)!==Number(base.old||0))
+          || ((hid.checked?1:0)!==Number(base.hidden));
         btn.disabled=!changed;
       }
-      pr.addEventListener("input", chk); hid.addEventListener("change", chk);
+      pr.addEventListener("input", chk); oldEl.addEventListener("input", chk); hid.addEventListener("change", chk);
       btn.addEventListener("click", function(){
         var price=Math.max(0,Math.round(Number(pr.value)||0));
-        save(name, price, hid.checked?1:0, base.section||"السماعات", base.order||999);
+        var oldPrice=Math.max(0,Math.round(Number(oldEl.value)||0));
+        if(oldPrice && oldPrice<=price){ toast("السعر قبل الخصم لازم يكون أكبر من السعر الحالي"); return; }
+        save(name, price, hid.checked?1:0, base.section||"السماعات", base.order||999, oldPrice);
       });
     });
   }
 
   function newId(){ return "mnu"+Date.now()+Math.random().toString(36).slice(2,6); }
 
-  function save(name, price, hidden, section, order){
+  function save(name, price, hidden, section, order, oldPrice){
     var id=newId(), now=Date.now();
     var doc={type:"add", name:"mnu|"+String(name), amount:Number(price)||0, id:id,
              at:new Date(now).toISOString(), atMs:now,
-             note:JSON.stringify({s:section||"السماعات", h:hidden?1:0, o:order||999})};
+             note:JSON.stringify({s:section||"السماعات", h:hidden?1:0, o:order||999, op:Number(oldPrice)||0})};
     return loadSdk().then(function(m){
       return m.f.setDoc(m.f.doc(m.db,COL,id), doc);
     }).then(function(){
-      ops.push({id:id,name:name,amount:Number(price)||0,atMs:now,meta:{s:section,h:hidden?1:0,o:order}});
+      ops.push({id:id,name:name,amount:Number(price)||0,atMs:now,meta:{s:section,h:hidden?1:0,o:order,op:Number(oldPrice)||0}});
       toast("اتحفظ ✓ — المنيو العام هيتحدّث في أقرب وقت");
       render();
       return true;
