@@ -140,10 +140,11 @@
         var out=[];
         qs.forEach(function(d){
           var v=d.data()||{};
-          if(String(v.type||"")!=="menu") return;
+          if(String(v.type||"")!=="add") return;
+          if(String(v.name||"").indexOf("mnu|")!==0) return;
           var meta={};
           try{ meta=JSON.parse(v.note||"{}"); }catch(e){ meta={}; }
-          out.push({id:String(v.id||d.id),name:String(v.name||""),amount:Number(v.amount)||0,atMs:Number(v.atMs)||0,meta:meta});
+          out.push({id:String(v.id||d.id),name:String(v.name||"").replace(/^mnu\|/,""),amount:Number(v.amount)||0,atMs:Number(v.atMs)||0,meta:meta});
         });
         out.sort(function(a,b){ return a.atMs-b.atMs; });
         return out;
@@ -202,7 +203,7 @@
 
   function save(name, price, hidden, section, order){
     var id=newId(), now=Date.now();
-    var doc={type:"menu", name:String(name), amount:Number(price)||0, id:id,
+    var doc={type:"add", name:"mnu|"+String(name), amount:Number(price)||0, id:id,
              at:new Date(now).toISOString(), atMs:now,
              note:JSON.stringify({s:section||"السماعات", h:hidden?1:0, o:order||999})};
     return loadSdk().then(function(m){
