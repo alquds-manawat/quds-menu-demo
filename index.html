@@ -933,7 +933,9 @@ if('serviceWorker' in navigator){addEventListener('load',function(){navigator.se
       '<div class="menu-info"><div class="menu-name">'+it.name+'</div>'+
       '<span class="menu-avail">متوفر</span><div class="menu-price-row">'+
       '<span class="menu-price">'+it.price+' <small>ج.م</small></span>'+
-      '<span class="menu-old-price">'+(it.old||'')+'</span></div></div>';
+      '<span class="menu-old-price">'+(it.old||'')+'</span></div>'+
+      '<button class="qcart-add" type="button" aria-label="اطلب '+it.name+'">اطلب</button>'+
+      '</div>';
     return d;
   }
   function apply(data){
