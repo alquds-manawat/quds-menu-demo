@@ -1,14 +1,14 @@
 {
  "v": 1,
- "updatedAt": "2026-12-20T22:15:10+02:00",
- "appliedAtMs": 1797797703159,
+ "updatedAt": "2026-12-20T23:06:23+02:00",
+ "appliedAtMs": 1797800474342,
  "sections": [
   "السماعات"
  ],
  "items": [
   {
    "name": "سماعة YLSAN HF-01",
-   "price": 25,
+   "price": 30,
    "old": 45,
    "brand": "YLSAN",
    "section": "السماعات",
@@ -18,7 +18,7 @@
   },
   {
    "name": "سماعة SMS Q900",
-   "price": 20,
+   "price": 30,
    "old": 40,
    "brand": "SMS",
    "section": "السماعات",
@@ -28,7 +28,7 @@
   },
   {
    "name": "سماعة U19 ستيريو",
-   "price": 25,
+   "price": 30,
    "old": 50,
    "brand": "U19",
    "section": "السماعات",
@@ -38,7 +38,7 @@
   },
   {
    "name": "سماعة SY-9",
-   "price": 25,
+   "price": 40,
    "old": 50,
    "brand": "SY-9",
    "section": "السماعات",
@@ -48,7 +48,7 @@
   },
   {
    "name": "سماعة دولفين DR01",
-   "price": 25,
+   "price": 35,
    "old": 50,
    "brand": "دولفين",
    "section": "السماعات",
@@ -58,7 +58,7 @@
   },
   {
    "name": "سماعة ياسون أصلية CX330",
-   "price": 30,
+   "price": 50,
    "old": 60,
    "brand": "ياسون",
    "section": "السماعات",
@@ -78,7 +78,7 @@
   },
   {
    "name": "سماعة بلو D42",
-   "price": 35,
+   "price": 50,
    "old": 70,
    "brand": "بلو",
    "section": "السماعات",
@@ -88,7 +88,7 @@
   },
   {
    "name": "سماعة Pantone",
-   "price": 40,
+   "price": 60,
    "old": 80,
    "brand": "Pantone",
    "section": "السماعات",
@@ -98,7 +98,7 @@
   },
   {
    "name": "سماعة SENYA SH-28",
-   "price": 40,
+   "price": 60,
    "old": 80,
    "brand": "SENYA",
    "section": "السماعات",
@@ -108,7 +108,7 @@
   },
   {
    "name": "سماعة ياسون X2 إكسترا باس",
-   "price": 45,
+   "price": 60,
    "old": 90,
    "brand": "ياسون",
    "section": "السماعات",
@@ -118,7 +118,7 @@
   },
   {
    "name": "سماعة سترونج D17",
-   "price": 50,
+   "price": 80,
    "old": 100,
    "brand": "سترونج",
    "section": "السماعات",
@@ -128,7 +128,7 @@
   },
   {
    "name": "سماعة NUMBER ONE NO-29",
-   "price": 50,
+   "price": 70,
    "old": 100,
    "brand": "نمبر 1",
    "section": "السماعات",
@@ -138,7 +138,7 @@
   },
   {
    "name": "سماعة Samsung AKG",
-   "price": 50,
+   "price": 70,
    "old": 100,
    "brand": "Samsung",
    "section": "السماعات",
@@ -148,7 +148,7 @@
   },
   {
    "name": "سماعة نمبر 1 A-20",
-   "price": 55,
+   "price": 60,
    "old": 110,
    "brand": "نمبر 1",
    "section": "السماعات",
@@ -158,7 +158,7 @@
   },
   {
    "name": "سماعة Ayunwish AW-962",
-   "price": 55,
+   "price": 80,
    "old": 110,
    "brand": "Ayunwish",
    "section": "السماعات",
@@ -168,7 +168,7 @@
   },
   {
    "name": "سماعة NUMBER ONE NO-5",
-   "price": 55,
+   "price": 75,
    "old": 110,
    "brand": "نمبر 1",
    "section": "السماعات",
@@ -178,7 +178,7 @@
   },
   {
    "name": "سماعة 2A ELHADARY 2A-03",
-   "price": 60,
+   "price": 80,
    "old": 120,
    "brand": "2A ELHADARY",
    "section": "السماعات",
@@ -188,7 +188,7 @@
   },
   {
    "name": "سماعة NUMBER ONE A-70",
-   "price": 70,
+   "price": 100,
    "old": 140,
    "brand": "نمبر 1",
    "section": "السماعات",
@@ -198,7 +198,7 @@
   },
   {
    "name": "سماعة NUMBER ONE A-50",
-   "price": 70,
+   "price": 100,
    "old": 140,
    "brand": "نمبر 1",
    "section": "السماعات",
@@ -208,7 +208,7 @@
   },
   {
    "name": "سماعة FC Heydr FC-H5",
-   "price": 75,
+   "price": 120,
    "old": 150,
    "brand": "FC",
    "section": "السماعات",
@@ -218,7 +218,7 @@
   },
   {
    "name": "سماعة ديجيتال GD EP-03",
-   "price": 75,
+   "price": 100,
    "old": 150,
    "brand": "ديجيتال",
    "section": "السماعات",
@@ -228,7 +228,7 @@
   },
   {
    "name": "سماعة REMAX X4",
-   "price": 75,
+   "price": 110,
    "old": 150,
    "brand": "REMAX",
    "section": "السماعات",
@@ -238,7 +238,7 @@
   },
   {
    "name": "سماعة XOOXI K1R",
-   "price": 75,
+   "price": 110,
    "old": 150,
    "brand": "XOOXI",
    "section": "السماعات",
@@ -248,7 +248,7 @@
   },
   {
    "name": "سماعة Blue R10",
-   "price": 75,
+   "price": 110,
    "old": 150,
    "brand": "بلو",
    "section": "السماعات",
@@ -258,7 +258,7 @@
   },
   {
    "name": "سماعة 2A ELHADARY 2A-666",
-   "price": 85,
+   "price": 130,
    "old": 170,
    "brand": "2A ELHADARY",
    "section": "السماعات",
@@ -268,7 +268,7 @@
   },
   {
    "name": "تشكيل سماعات K3 PRO",
-   "price": 100,
+   "price": 150,
    "old": 200,
    "brand": "K3 PRO",
    "section": "السماعات",
@@ -278,7 +278,7 @@
   },
   {
    "name": "سماعة 3TECH TE004 أبيض",
-   "price": 150,
+   "price": 200,
    "old": 300,
    "brand": "3TECH",
    "section": "السماعات",
@@ -288,7 +288,7 @@
   },
   {
    "name": "سماعة 3TECH TE201",
-   "price": 225,
+   "price": 300,
    "old": 450,
    "brand": "3TECH",
    "section": "السماعات",
@@ -298,7 +298,7 @@
   },
   {
    "name": "سماعة 3TECH TE200 تايب سي",
-   "price": 225,
+   "price": 350,
    "old": 450,
    "brand": "3TECH",
    "section": "السماعات",
@@ -308,7 +308,7 @@
   },
   {
    "name": "سماعة 3TECH",
-   "price": 225,
+   "price": 350,
    "old": 450,
    "brand": "3TECH",
    "section": "السماعات",
@@ -318,7 +318,7 @@
   },
   {
    "name": "سماعة 3Tech تايب سي",
-   "price": 250,
+   "price": 350,
    "old": 500,
    "brand": "3TECH",
    "section": "السماعات",
@@ -328,7 +328,7 @@
   },
   {
    "name": "سماعة بلوتوث Oraimo Necklace Lite OEB-311",
-   "price": 675,
+   "price": 750,
    "old": 850,
    "brand": "Oraimo",
    "section": "السماعات",
@@ -338,13 +338,13 @@
   },
   {
    "name": "ساعة سمارت Oraimo Watch 5 Lite",
-   "price": 900,
+   "price": 1000,
    "old": 1100,
    "brand": "Oraimo",
    "section": "السماعات",
    "order": 32,
    "img": "https://alquds-manawat.github.io/quds-menu/new-11-oraimo-watch5-lite.jpg",
-   "hidden": 1
+   "hidden": 0
   },
   {
    "name": "شاحن سريع 20 واط",
