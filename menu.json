@@ -1,14 +1,14 @@
 {
  "v": 1,
- "updatedAt": "2026-12-20T21:40:00+02:00",
- "appliedAtMs": 0,
+ "updatedAt": "2026-12-20T21:45:23+02:00",
+ "appliedAtMs": 1797795916963,
  "sections": [
   "السماعات"
  ],
  "items": [
   {
    "name": "سماعة YLSAN HF-01",
-   "price": 20,
+   "price": 25,
    "old": 40,
    "brand": "YLSAN",
    "section": "السماعات",
@@ -344,6 +344,16 @@
    "section": "السماعات",
    "order": 32,
    "img": "https://alquds-manawat.github.io/quds-menu/new-11-oraimo-watch5-lite.jpg",
+   "hidden": 1
+  },
+  {
+   "name": "شاحن سريع 20 واط",
+   "price": 150,
+   "old": 0,
+   "brand": "",
+   "section": "السماعات",
+   "order": 999,
+   "img": "",
    "hidden": 0
   }
  ]
