@@ -34,7 +34,9 @@
   .search svg{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted);pointer-events:none}
   .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px;margin-bottom:9px}
   .item.off{opacity:.62}
-  .row1{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .row0{display:flex;align-items:center;gap:10px}
+  .thumb{width:54px;height:54px;border-radius:11px;object-fit:cover;background:var(--card2);border:1px solid var(--line2);flex:0 0 auto}
+  .row1{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:1;min-width:0}
   .nm{font-size:14.5px;font-weight:800;line-height:1.35;flex:1;min-width:0}
   .pricebox{display:flex;align-items:center;gap:6px;margin-top:9px}
   .pricebox input{height:42px;width:104px;text-align:center;font-size:16px;font-weight:800}
@@ -178,9 +180,12 @@
     if(!items.length){ html='<div class="muted">مفيش صنف بالاسم ده.</div>'; }
     items.forEach(function(x){
       var off=x.hidden?" off":"";
+      var thumb=x.img||'https://alquds-manawat.github.io/quds-menu/27-icon-512.png';
       html+='<div class="item'+off+'" data-name="'+esc(x.name)+'">'
+        + '<div class="row0">'
+        + '<img class="thumb" src="'+esc(thumb)+'" alt="" loading="lazy">'
         + '<div class="row1"><div class="nm">'+esc(x.name)+(x.pending?' <span class="muted">•</span>':'')+'</div>'
-        + '<label class="sw"><input type="checkbox" class="hid"'+(x.hidden?' checked':'')+'> مخفي</label></div>'
+        + '<label class="sw"><input type="checkbox" class="hid"'+(x.hidden?' checked':'')+'> مخفي</label></div></div>'
         + '<div class="pricebox"><input class="pr" type="number" inputmode="numeric" value="'+x.price+'"><span class="cur">ج.م</span>'
         + '<button class="save" disabled>حفظ</button></div>'
         + '</div>';
